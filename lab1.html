@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<center>
+    <table bgcolor="#ccff66" border="1" bordercolor="#ff0000" cellpadding="10" cellspacing="0" width="500">
+        <tr>
+            <td align="center">
+                <form>
+                    <h3><font color="#ff0000">Personal Details</font></h3>
+
+                    <p>
+                        Name: <input type="text" name="name" size="25">
+                    </p>
+
+                    <p>
+                        Password: <input type="password" name="password" size="25">
+                    </p>
+
+                    <p>
+                        E-mail id: <input type="email" name="email" size="25">
+                    </p>
+
+                    <p>
+                        Gender: 
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </p>
+
+                    <p>
+                        Contact#: <input type="tel" name="contact" size="25">
+                    </p>
+
+                    <h3><font color="#ff0000">Educational Qualification</font></h3>
+
+                    <p>
+                        Degree: 
+                        <select name="degree">
+                            <option value="">-- Select Group --</option>
+                            <option value="btech">B.Tech</option>
+                            <option value="bsc">B.Sc</option>
+                            <option value="bcom">B.Com</option>
+                            <option value="mtech">M.Tech</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        Engineering: 
+                        <select name="engineering">
+                            <option value="">-- Select Group --</option>
+                            <option value="cse">Computer Science</option>
+                            <option value="ece">Electronics</option>
+                            <option value="eee">Electrical</option>
+                            <option value="mech">Mechanical</option>
+                            <option value="civil">Civil</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        Hobbies: 
+                        <input type="checkbox" name="hobbies" value="chess"> Playing chess
+                        <input type="checkbox" name="hobbies" value="reading"> Reading Books
+                    </p>
+
+                    <h3><font color="#ff0000">Address</font></h3>
+
+                    <p>
+                        <textarea name="address" rows="5" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        Attch Resume: <input type="file" name="resume">
+                    </p>
+
+                    <p>
+                        <input type="submit" value="SUBMIT">
+                    </p>
+                </form>
+            </td>
+        </tr>
+    </table>
+</center>
+
+</body>
+</html>
